@@ -1,0 +1,12 @@
+/*desktop first*/
+.menu-grid {
+display: grid;
+grid-template-columns: repeat(3 1fr);
+}
+/*Override for smaller screens*/
+@media(max-width:760px) {
+    .menu-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+

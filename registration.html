@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="look.css">
+        <meta charset="UTF-8">
+         <title>Registration - Moji Coffee Shop</title>
+         <link rel="stylesheet" href="style.css"
+    </head>
+<body>
+    <header>
+        <h1>Moji Coffee Shop Registration</h1>
+        <nav>
+            <a href="about.html">About Me</a><br>            
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Available Training Courses</h2>
+            <table border="1">
+                <tr>
+                    <th>Courses</th>
+                    <th>Duration</th>
+                    <th>Pricing</th>                    
+                </tr>
+                <tr>
+                    <td>Barista</td>
+                    <td>3 Months</td>
+                    <td>Ksh.25000</td>
+                </tr>
+                <tr>
+                    <td>Baking</td>
+                    <td>2 Months</td>
+                    <td>Ksh.20000</td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2>Registration Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Information</legend>                    
+                    <label>Full Name:</label><br>
+                    <input type="text" name="fullname" placeholder="Enter fullname" required><br><br>
+                    <label>Phone Number:</label><br>
+                    <input type="number" name="phonenumber"><br><br>
+                    <label>Date of Birth</label><br>
+                    <input type="date" name="dob"><br><br>
+                    <label>Email</label><br>
+                    <input type="email" name="email" placeholder="e.g.example@gmail.com" required><br><br>
+                    <label>ID Number</label><br>
+                    <input type="number" name="IDno" required><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Course Selection</legend>
+                    <p>Select Course</p>
+                    <label>Barista<input type="checkbox" name="courses" value="barista"></label><br>
+                    <label>Baking <input type="checkbox" name="courses" value="baking"></label>
+                                    
+                </fieldset><br>
+                <button class="btn">Submit</button> 
+            </form>
+        </section>
+    </main>
+    <footer>
+        <nav class="footer-links">
+            <a href="home.html">Back to Homepage</a>
+        </nav>
+        <p>&copy; 2026 Moji's Coffee Shop. </p>
+    </footer>
+</body>
+</html>
